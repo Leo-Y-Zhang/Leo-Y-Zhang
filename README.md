@@ -127,6 +127,7 @@ Built and maintain the team's website, a lap-time game and a project, risk and b
 
 Most of the code in these repositories was written with AI coding tools
 (Claude and Codex). The OEIS terms were reviewed by the OEIS editors before
-they were accepted.
+they were accepted. My part was choosing the projects, directing the work
+and deciding what was published.
 
 [Website](https://leo-y-zhang.github.io/PersonalWebsite/) · [ORCID](https://orcid.org/0009-0008-1145-7969)
