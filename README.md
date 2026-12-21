@@ -52,8 +52,8 @@ Also: [RadoRecords](https://github.com/Leo-Y-Zhang/RadoRecords), thirty new term
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Leo-Y-Zhang/TileFish"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tilefish-dark.webp"><img alt="Tilefish in the browser: a board, a rack and the move list" src="assets/tilefish-light.webp" width="100%"></picture></a>
-<br><b><a href="https://github.com/Leo-Y-Zhang/TileFish">Tilefish</a></b> · <a href="https://leo-y-zhang.github.io/TileFish/">play it</a><br>
+<a href="https://github.com/TilefishDev/TileFish"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tilefish-dark.webp"><img alt="Tilefish in the browser: a board, a rack and the move list" src="assets/tilefish-light.webp" width="100%"></picture></a>
+<br><b><a href="https://github.com/TilefishDev/TileFish">Tilefish</a></b> · <a href="https://tilefishdev.github.io/TileFish/">play it</a><br>
 A Scrabble engine in one C++ file that runs in the browser: Monte Carlo simulation, exact endgames, tournament lexicons and a daily puzzle.
 </td>
 <td width="50%" valign="top">
