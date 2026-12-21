@@ -99,25 +99,32 @@ Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), partitions a real
 [QuantumCompiler](https://github.com/Leo-Y-Zhang/QuantumCompiler) ·
 [MeltSim](https://github.com/Leo-Y-Zhang/MeltSim)
 
+## Testing and measurement
+
+- **[SuiteAudit](https://github.com/Leo-Y-Zhang/SuiteAudit)** finds tests that cannot fail. On [PyPI](https://pypi.org/project/suiteaudit/) and the [GitHub Marketplace](https://github.com/marketplace/actions/suiteaudit).
+- **[PromptInjectionLab](https://github.com/Leo-Y-Zhang/PromptInjectionLab)** is a registered study of four free prompt-injection detectors: hiding an attack in a short document cut one detector's rate from 91% to 39%.
+- **[EvalAssay](https://github.com/Leo-Y-Zhang/EvalAssay)** splits a benchmark score into ability and known artefacts. On MMLU, always picking the longest option scores 3.3 points above chance.
+
 ## Teams and competitions
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/ClimateMesh"><img alt="ClimateMesh live risk map of London during a flood scenario" src="assets/climatemesh.webp" width="100%"></a>
-<br><b><a href="https://github.com/Leo-Y-Zhang/ClimateMesh">ClimateMesh</a></b> · PA Raspberry Pi Competition 2026<br>
-Led the software for a team of two: twenty sensing nodes scoring flood and heat risk in real time on a Raspberry Pi, with 476 automated tests.
+<br><b><a href="https://github.com/Leo-Y-Zhang/ClimateMesh">ClimateMesh</a></b> · PA Raspberry Pi Competition 2026–27<br>
+Led the software for a team of two: twenty nodes across London scoring flood and heat risk in real time on one Raspberry Pi, tested on recorded storms, with 807 automated tests.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/EndeavourRacing"><img alt="The Endeavour Racing website" src="assets/endeavour.webp" width="100%"></a>
-<br><b><a href="https://github.com/Leo-Y-Zhang/EndeavourRacing">Endeavour Racing</a></b> · STEM Racing 2026<br>
-Built and maintain the team's website, a lap-time game and a project, risk and budget dashboard.
+<br><b><a href="https://github.com/Leo-Y-Zhang/EndeavourRacing">Endeavour Racing</a></b> · STEM Racing 2025–26<br>
+Project Manager: 1st place and Best Engineered Car at the regional finals, then Best Portfolios at the UK National Finals (Development Class). Built the team's website, a lap-time game and a project dashboard.
 </td>
 </tr>
 </table>
 
-- **Wharton Global High School Investment Competition 2026–27**: Portfolio Manager and quantitative lead for HergaCapital; final report submitted in December 2026.
-- **FIRST Tech Challenge 2024–25**: coder and engineer on Team Euclid's competition robot.
+- **British Algorithmic Olympiad**: Gold (2026).
+- **FIRST Tech Challenge 2024–25**: coder and engineer on Team Euclid's competition robot, which qualified for the UK Nationals.
+- **Wharton Global High School Investment Competition 2026–27**: Portfolio Manager and quantitative lead; final report submitted in December 2026.
 - **National Cipher Challenge 2026**: built [CipherTool](https://github.com/Leo-Y-Zhang/CipherTool), a classical-cipher toolkit with an English language model.
 - **UK Mathematics Trust**: Intermediate Mathematical Challenge Gold (2023, qualified for the Grey Kangaroo); Senior Mathematical Challenge Silver (2025).
 - **British Physics Olympiad**: Intermediate Physics Challenge Silver (2026).
