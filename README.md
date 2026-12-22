@@ -101,9 +101,22 @@ Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), cuts the network 
 
 ## Testing and measurement
 
-- **[SuiteAudit](https://github.com/Leo-Y-Zhang/SuiteAudit)** finds tests that cannot fail. On [PyPI](https://pypi.org/project/suiteaudit/) and the [GitHub Marketplace](https://github.com/marketplace/actions/suiteaudit).
-- **[PromptInjectionLab](https://github.com/Leo-Y-Zhang/PromptInjectionLab)** is a registered study of four free prompt-injection detectors: hiding an attack in a short document cut one detector's rate from 91% to 39%.
-- **[EvalAssay](https://github.com/Leo-Y-Zhang/EvalAssay)** splits a benchmark score into ability and known artefacts. On MMLU, always picking the longest option scores 3.3 points above chance.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Leo-Y-Zhang/SuiteAudit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/suiteaudit-dark.svg"><img alt="A test that compares a value with itself: pytest reports 1 passed, SuiteAudit reports a tautology" src="assets/suiteaudit-light.svg" width="100%"></picture></a>
+<br><b><a href="https://github.com/Leo-Y-Zhang/SuiteAudit">SuiteAudit</a></b> · <a href="https://pypi.org/project/suiteaudit/">PyPI</a> · <a href="https://github.com/marketplace/actions/suiteaudit">GitHub Action</a><br>
+Finds tests that cannot fail, by reading their code. Tried on 19,584 tests of eleven open-source projects before its release.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Leo-Y-Zhang/PromptInjectionLab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/promptinjectionlab-dark.svg"><img alt="Attacks caught alone and inside a document: ProtectAI v2 91% and 39%, PangolinGuard 85% and 70%" src="assets/promptinjectionlab-light.svg" width="100%"></picture></a>
+<br><b><a href="https://github.com/Leo-Y-Zhang/PromptInjectionLab">PromptInjectionLab</a></b><br>
+A registered study of four free prompt-injection detectors: what they catch, what gets past them, and what they flag by mistake.
+</td>
+</tr>
+</table>
+
+Also: [EvalAssay](https://github.com/Leo-Y-Zhang/EvalAssay), splits a benchmark score into ability and known artefacts
 
 ## Teams and competitions
 
