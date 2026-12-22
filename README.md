@@ -43,23 +43,16 @@ Finds OEIS sequences that stopped because a brute force got slow, and extends th
 
 Also: [RadoRecords](https://github.com/Leo-Y-Zhang/RadoRecords), thirty new terms of A250026 ·
 [Ratified](https://github.com/Leo-Y-Zhang/Ratified), the RUP and RAT rules proved sound in Lean 4 ·
-[DiscrepancyRecords](https://github.com/Leo-Y-Zhang/DiscrepancyRecords), Erdős problem #176 (A398541) ·
-[PalindromicVDW](https://github.com/Leo-Y-Zhang/PalindromicVDW) ·
-[CycleRamsey](https://github.com/Leo-Y-Zhang/CycleRamsey)
+[DiscrepancyRecords](https://github.com/Leo-Y-Zhang/DiscrepancyRecords), Erdős problem #176 (A398541)
 
 ## Games and language
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <a href="https://github.com/TilefishDev/TileFish"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tilefish-dark.webp"><img alt="Tilefish in the browser: a board, a rack and the move list" src="assets/tilefish-light.webp" width="100%"></picture></a>
 <br><b><a href="https://github.com/TilefishDev/TileFish">Tilefish</a></b> · <a href="https://tilefishdev.github.io/TileFish/">play it</a><br>
 A Scrabble engine in one C++ file that runs in the browser: Monte Carlo simulation, endgame search, tournament lexicons and a daily puzzle.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Leo-Y-Zhang/ChessPuzzleForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chesspuzzleforge-dark.svg"><img alt="Morphy's Opera Game: Qb8+, Nxb8, Rd8 mate" src="assets/chesspuzzleforge-light.svg" width="100%"></picture></a>
-<br><b><a href="https://github.com/Leo-Y-Zhang/ChessPuzzleForge">ChessPuzzleForge</a></b><br>
-Generates chess puzzles and mines them from real games, keeping one only when its own engine proves the answer.
 </td>
 </tr>
 <tr>
@@ -96,7 +89,6 @@ A Monte Carlo path tracer in TypeScript with no runtime dependencies, whose test
 Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), cuts the network of small key-value clusters and checks whether what the clients saw was possible ·
 [HartBeat](https://github.com/Leo-Y-Zhang/HartBeat), a RISC-V interpreter in Rust ·
 [DeterministicRaft](https://github.com/Leo-Y-Zhang/DeterministicRaft) ·
-[QuantumCompiler](https://github.com/Leo-Y-Zhang/QuantumCompiler) ·
 [MeltSim](https://github.com/Leo-Y-Zhang/MeltSim)
 
 ## Testing and measurement
@@ -115,8 +107,6 @@ A registered study of four free prompt-injection detectors: what they catch, wha
 </td>
 </tr>
 </table>
-
-Also: [EvalAssay](https://github.com/Leo-Y-Zhang/EvalAssay), splits a benchmark score into ability and known artefacts
 
 ## Teams and competitions
 
