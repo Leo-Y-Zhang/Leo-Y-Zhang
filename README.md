@@ -86,9 +86,8 @@ A Monte Carlo path tracer in TypeScript with no runtime dependencies, whose test
 </tr>
 </table>
 
-Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), cuts the network of small key-value clusters and checks whether what the clients saw was possible ·
-[HartBeat](https://github.com/Leo-Y-Zhang/HartBeat), a RISC-V interpreter in Rust ·
-[DeterministicRaft](https://github.com/Leo-Y-Zhang/DeterministicRaft) ·
+Also: [HartBeat](https://github.com/Leo-Y-Zhang/HartBeat), a RISC-V interpreter in Rust ·
+[DeterministicRaft](https://github.com/Leo-Y-Zhang/DeterministicRaft), the Raft consensus algorithm in a fault simulator ·
 [MeltSim](https://github.com/Leo-Y-Zhang/MeltSim)
 
 ## Testing and measurement
