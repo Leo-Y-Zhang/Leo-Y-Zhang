@@ -4,12 +4,12 @@
 </picture>
 
 Most of what is here started from combinatorics, chess, Scrabble or Classical Greek. The thread
-through all of it is software that shows its working: a new value ships with a certificate you
-can check by hand, a proof ships with a checker that does not take the solver's word for it, and
-a puzzle is kept only when an engine has proved its answer.
+through all of it is software that shows its working: a lower bound ships with a colouring you
+can check by hand, most upper bounds with proofs that a separate checker has replayed, and a puzzle
+is kept only when an engine has proved its answer.
 
 **174** terms accepted into the [OEIS](https://oeis.org) across **21** sequences ·
-**3** pull requests merged into [hflow](https://github.com/Hebbian-Robotics/hflow/pulls?q=is%3Apr+author%3ALeo-Y-Zhang+is%3Amerged) (Hebbian Robotics, YC S26) ·
+**3** pull requests merged into [hflow](https://github.com/Hebbian-Robotics/hflow/pulls?q=is%3Apr+author%3ALeo-Y-Zhang+is%3Amerged) (Hebbian Robotics, a Y Combinator company) ·
 a Lean 4 soundness proof, [preprint aiXiv:2610.03288](https://aixiv.online/abs/2610.03288)
 
 ## Mathematics and proof
@@ -54,7 +54,7 @@ Also: [RadoRecords](https://github.com/Leo-Y-Zhang/RadoRecords), thirty new term
 <td width="50%" valign="top">
 <a href="https://github.com/TilefishDev/TileFish"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tilefish-dark.webp"><img alt="Tilefish in the browser: a board, a rack and the move list" src="assets/tilefish-light.webp" width="100%"></picture></a>
 <br><b><a href="https://github.com/TilefishDev/TileFish">Tilefish</a></b> · <a href="https://tilefishdev.github.io/TileFish/">play it</a><br>
-A Scrabble engine in one C++ file that runs in the browser: Monte Carlo simulation, exact endgames, tournament lexicons and a daily puzzle.
+A Scrabble engine in one C++ file that runs in the browser: Monte Carlo simulation, endgame search, tournament lexicons and a daily puzzle.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/ChessPuzzleForge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chesspuzzleforge-dark.svg"><img alt="Morphy's Opera Game: Qb8+, Nxb8, Rd8 mate" src="assets/chesspuzzleforge-light.svg" width="100%"></picture></a>
@@ -93,7 +93,7 @@ A Monte Carlo path tracer in TypeScript with no runtime dependencies, whose test
 </tr>
 </table>
 
-Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), partitions a real cluster and checks the history for linearizability ·
+Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), cuts the network of small key-value clusters and checks whether what the clients saw was possible ·
 [HartBeat](https://github.com/Leo-Y-Zhang/HartBeat), a RISC-V interpreter in Rust ·
 [DeterministicRaft](https://github.com/Leo-Y-Zhang/DeterministicRaft) ·
 [QuantumCompiler](https://github.com/Leo-Y-Zhang/QuantumCompiler) ·
@@ -112,7 +112,7 @@ Also: [Splitbrain](https://github.com/Leo-Y-Zhang/Splitbrain), partitions a real
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/ClimateMesh"><img alt="ClimateMesh live risk map of London during a flood scenario" src="assets/climatemesh.webp" width="100%"></a>
 <br><b><a href="https://github.com/Leo-Y-Zhang/ClimateMesh">ClimateMesh</a></b> · PA Raspberry Pi Competition 2026–27<br>
-Led the software for a team of two: twenty nodes across London scoring flood and heat risk in real time on one Raspberry Pi, tested on recorded storms, with 807 automated tests.
+Led the software for a team of two: twenty London sites scored for flood and heat risk on one Raspberry Pi, tested on recorded storms, with 807 automated tests.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/EndeavourRacing"><img alt="The Endeavour Racing website" src="assets/endeavour.webp" width="100%"></a>
@@ -126,8 +126,8 @@ Project Manager: 1st place and Best Engineered Car at the regional finals, then 
 - **FIRST Tech Challenge 2024–25**: coder and engineer on Team Euclid's competition robot, which qualified for the UK Nationals.
 - **Wharton Global High School Investment Competition 2026–27**: Portfolio Manager and quantitative lead; final report submitted in December 2026.
 - **National Cipher Challenge 2026**: built [CipherTool](https://github.com/Leo-Y-Zhang/CipherTool), a classical-cipher toolkit with an English language model.
-- **UK Mathematics Trust**: Intermediate Mathematical Challenge Gold (2023, qualified for the Grey Kangaroo); Senior Mathematical Challenge Silver (2025).
-- **British Physics Olympiad**: Intermediate Physics Challenge Silver (2026).
+- **UK Mathematics Trust**: Intermediate Mathematical Challenge Gold; Senior Mathematical Challenge Silver (2025).
+- **British Physics Olympiad**: Intermediate Physics Challenge Silver.
 - **National Latin Exam**: Maxima Cum Laude and Silver Medal (2026).
 
 ## How this was made
