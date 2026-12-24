@@ -2,7 +2,7 @@
 
 Inputs: out/ (from figures.py), shots/ (from capture.py), shots/pathtracer-1280.png
 (PathTracer: `node dist/cli.js render scenes/showcase.json --width 1280 --height 800`),
-and the clones in FIG_REPOS (Osmium, ClimateMesh, PersonalWebsite).
+and the clones in FIG_REPOS (Osmium, ClimateMesh).
 """
 import os
 import shutil
@@ -75,9 +75,6 @@ if __name__ == "__main__":
     cm = Image.open(REPOS / "ClimateMesh" / "docs" / "screenshots" / "live-map-flood-demo.png")
     webp(cm.crop((476, 1010, 1525, 1666)).resize(TILE, Image.LANCZOS), P / "climatemesh.webp")
     webp(Image.open(SH / "pathtracer-1280.png").resize(TILE, Image.LANCZOS), P / "pathtracer.webp", q=90)
-    plt = FIN / "PitLaneTycoon" / "docs" / "media"
-    plt.mkdir(parents=True, exist_ok=True)
-    shutil.copy(REPOS / "PersonalWebsite" / "assets" / "img" / "pitlanetycoon.webp", plt / "pitlanetycoon.webp")
     for p in sorted(FIN.rglob("*")):
         if p.is_file():
             print(f"{p.relative_to(FIN)}  {p.stat().st_size // 1024} KB")
