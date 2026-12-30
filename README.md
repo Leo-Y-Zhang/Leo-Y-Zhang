@@ -9,7 +9,7 @@ can check by hand, most upper bounds with proofs that a separate checker has rep
 is kept only when an engine has proved its answer.
 
 **174** terms accepted into the [OEIS](https://oeis.org) across **21** sequences ·
-**4** merged pull requests: three in [hflow](https://github.com/Hebbian-Robotics/hflow/pulls?q=is%3Apr+author%3ALeo-Y-Zhang+is%3Amerged) (Hebbian Robotics, a Y Combinator company) and one in [BlackJAX](https://github.com/blackjax-devs/blackjax/pull/1076) (Bayesian inference) ·
+**5** merged pull requests: three in [hflow](https://github.com/Hebbian-Robotics/hflow/pulls?q=is%3Apr+author%3ALeo-Y-Zhang+is%3Amerged) (Hebbian Robotics, a Y Combinator company), one in [BlackJAX](https://github.com/blackjax-devs/blackjax/pull/1076) (Bayesian inference) and one in [Reason Network](https://github.com/reason-machines/reason-network/pull/231) (Rust) ·
 a Lean 4 soundness proof, [preprint aiXiv:2610.03288](https://aixiv.online/abs/2610.03288)
 
 ## Mathematics and proof
@@ -114,7 +114,7 @@ A registered study of four free prompt-injection detectors: what they catch, wha
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/ClimateMesh"><img alt="ClimateMesh live risk map of London during a flood scenario" src="assets/climatemesh.webp" width="100%"></a>
 <br><b><a href="https://github.com/Leo-Y-Zhang/ClimateMesh">ClimateMesh</a></b><br>
-Led the software for a team of two: twenty London sites scored for flood and heat risk on one Raspberry Pi, tested on recorded storms, with 807 automated tests.
+Led the software for a team of two: twenty London sites scored for flood and heat risk on one Raspberry Pi, tested on recorded storms, with 1,151 automated tests.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Leo-Y-Zhang/EndeavourRacing"><img alt="The Endeavour Racing website" src="assets/endeavour.webp" width="100%"></a>
