@@ -8,7 +8,7 @@ through all of it is software that shows its working: a lower bound ships with a
 can check by hand, most upper bounds with proofs that a separate checker has replayed, and a puzzle
 is kept only when an engine has proved its answer.
 
-**174** terms accepted into the [OEIS](https://oeis.org) across **21** sequences ·
+**207** terms accepted into the [OEIS](https://oeis.org) across **21** sequences ·
 **5** merged pull requests: three in [hflow](https://github.com/Hebbian-Robotics/hflow/pulls?q=is%3Apr+author%3ALeo-Y-Zhang+is%3Amerged) (Hebbian Robotics, a Y Combinator company), one in [BlackJAX](https://github.com/blackjax-devs/blackjax/pull/1076) (Bayesian inference) and one in [Reason Network](https://github.com/reason-machines/reason-network/pull/231) (Rust) ·
 a Lean 4 soundness proof, [preprint aiXiv:2610.03288](https://aixiv.online/abs/2610.03288)
 
